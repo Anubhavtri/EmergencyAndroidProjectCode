@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_round_home_24"
+            android:title="@string/booking" />
+        <item
+            android:id="@+id/nav_statistics"
+            android:icon="@drawable/ic_round_dashboard_24"
+            android:title="@string/menu_statistics" />
+<!--        <item-->
+<!--            android:id="@+id/nav_subscriptions"-->
+<!--            android:icon="@drawable/ic_round_loyalty_24"-->
+<!--            android:title="@string/menu_subscriptions" />-->
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_round_settings_24"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/nav_auth"
+            android:icon="@drawable/baseline_privacy_tip_24"
+            android:title="@string/auth_statment" />
+
+    </group>
+
+</menu>

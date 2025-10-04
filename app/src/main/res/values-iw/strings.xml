@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+
+~ Copyright (c) 2022.
+  ~ Anubhav tripathi
+  -->
+<resources>
+
+  <!-- HEBREW -->
+    <string name="app_name">Emergency.Taxi</string>
+    <string name="action_settings">הגדרות</string>
+     <string name="first_fragment_label">Primera Parte</string>
+    <string name="second_fragment_label">Segunda Parte</string>
+    <string name="next">הבא</string>
+    <string name="previous">קודם</string>
+
+    <string name="hello_first_fragment">Hola primera parte</string>
+
+    <string name="hello_second_fragment">Hola segunda parte. Arg: %1$s</string>
+    <string name="hello_blank_fragment">Hola parte en blanco</string>
+    <string name="login_register">הרשמה עם מספר טלפון</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="full_name">שם מלא</string>
+    <string name="last_name">שם משפחה</string>
+    <string name="first_name">שם</string>
+    <string name="postal_address">כתובת דואר</string>
+    <string name="registration_number">מספר רישום</string>
+    <string name="personal_id">תעודה מזהה</string>
+    <string name="driving_license_number">מספר רישיון נהיגה</string>
+    <string name="insurance_valid_until">תוקף הביטוח</string>
+    <string name="registration_valid_until">תוקף רישום הרכב</string>
+    <string name="license_valid_until">תוקף רישיון הנהיגה</string>
+    <string name="passenger_capacity">קיבולת נוסעים</string>
+    <string name="next_button">הבא</string>
+    <string name="change_number">שנה מספר</string>
+    <string name="profile_image">פרופיל</string>
+    <string name="driving_license">רשיון נהיגה</string>
+    <string name="vehicle_image">רכב</string>
+    <string name="vehicle_registration">רישום רכב</string>
+    <string name="vehicle_insurance">ביטוח חובה</string>
+    <string name="submit_details">שלח את הנתונים</string>
+    <string name="uploading_images">אנא המתן בזמן העלאת התמונות</string>
+    <string name="edit_application_button">ערוך את האפליקציה</string>
+    <string name="application_status">סטטוס האפליקציה</string>
+    <string name="title_activity_main">פעילות עיקרית</string>
+    <string name="navigation_drawer_open">פתח דפדפן</string>
+    <string name="navigation_drawer_close">לסגור את הדפדפן</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">דפדפן</string>
+    <string name="menu_home">Emergency.Taxi</string>
+    <string name="menu_notifications">התראות</string>
+    <string name="menu_statistics">סטטיסטיקה</string>
+    <string name="menu_settings">הגדרות</string>
+    <string name="menu_subscriptions">מנויים</string>
+    <string name="image_name">שם התמונה</string>
+    <string name="status">סטטוס</string>
+    <string name="more_info">עוד מידע</string>
+    <string name="street">רחוב</string>
+    <string name="house_no">מספר</string>
+    <string name="neighborhood">מחוז</string>
+    <string name="country">מדינה</string>
+    <string name="postal_code">מיקוד</string>
+    <string name="city">העיר</string>
+    <string name="menu_available">זמין</string>
+    <string name="menu_socket_connected">זמין</string>
+    <string name="booking_details">ראה במפה</string>
+    <string name="profile">פרופיל</string>
+    <string name="reason">סיבה</string>
+    <string name="update_details">עדכן פרטים</string>
+    <string name="updating_details_message">מעדכן, אנא המתן</string>
+    <string name="edit_profile">ערוך פרופיל</string>
+    <string name="ok">OK</string>
+    <string name="cancel">לבטל</string>
+    <string name="note">הערה</string>
+    <string name="after_editing_dialog_text">העדכון כפוף לאימות על מנת לקבל נסיעות.</string>
+    <string name="continue_without_updating">המשך ללא עדכון</string>
+    <string name="label_driver_update_fragment">לעדכן</string>
+    <string name="label_login_fragment">Emergency.Taxi</string>
+    <string name="label_driver_form_fragment">יישום נהג</string>
+    <string name="decline_button_text">לדחות</string>
+    <string name="accept_button_text">לקבל</string>
+    <string name="current_ride">נסיעה נוכחית</string>
+    <string name="if_the_passenger_not_arrives_you_can_cancel_the_booking">הערה: אם הנוסע לא מגיע, ניתן לבטל את ההזמנה.</string>
+    <string name="cancel_trip">לבטל נסיעה</string>
+    <string name="waiting_for_booking">מחכה להזמנה</string>
+    <string name="booking_details_title">פרטי הזמנה</string>
+    <string name="allow_precise_location">לאפשר מיקום מדויק</string>
+    <string name="allow_precise_location_content">\"נדרשת הרשאת מיקום מדויקת כדי שהאפליקציה תפעל כראוי. \"</string>
+    <string name="trip_rejected_auto_snackbar">ההזמנה נדחתה אוטומטית…</string>
+    <string name="start_trip_button_text">להתחיל נסיעה</string>
+    <string name="complete_trip_button_text">נסיעה נגמרה</string>
+    <string name="loading_text">טעינה</string>
+    <string name="retry_text">לחזור</string>
+    <string name="summary_title">סיכום</string>
+    <string name="to_collect">לשלם</string>
+    <string name="refresh_button_text">עדכן סטטוס</string>
+    <string name="you_have_not_done_any_trips_yet">עדיין לא עשית שום נסיעה</string>
+    <string name="you_don_t_have_any_subscriptions">אין לך מנוי.</string>
+    <string name="activate_button">להפעיל</string>
+    <string name="view_plans_button_text">ראה את כל התוכניות</string>
+    <string name="plans_fragment_label">התוכניות</string>
+    <string name="no_plans_in_this_area">אין תוכניות בתחום הזה</string>
+    <string name="select_plan_button_label">לבחור</string>
+    <string name="days">ימים</string>
+    <string name="price">מחיר</string>
+    <string name="validity">תוקף</string>
+    <string name="do_you_accept_credit_cards">האם_אתה_מקבל_כרטיסי אשראי</string>
+    <string name="vehicle_info">מידע לגבי הרכב</string>
+    <string name="current_status">מצב בפועל</string>
+    <string name="passenger_phone_number">מספר טלפון</string>
+    <string name="executive_taxi">מונית מנהלים</string>
+    <string name="taxi">מונית</string>
+    <string name="vehicle_type">סוג רכב</string>
+    <string name="vehicle_brand">יצרן</string>
+    <string name="model_year">שנת ייצור</string>
+    <string name="personal_info">מידע אישי</string>
+    <string name="images_label">תמונות</string>
+    <string name="please_double_check_your_details_before_submitting_the_application_form">אנא בדוק שוב את הפרטים לפני שליחת הטופס</string>
+    <string name="logout_label">להתנתק</string>
+    <string name="current_subscription">מנוי נוכחי</string>
+    <string name="approved">עבר</string>
+    <string name="switch_available_label">זמין</string>
+    <string name="switch_not_available_label">לא זמין</string>
+    <string-array name="vehicle_type">
+        <item>מונית</item>
+        <item>רכב תיירותי</item>
+    </string-array>
+    <string name="pending">עדיין לא אושר</string>
+    <string name="declined">נדחה</string>
+    <string name="blocked">חסום</string>
+    <string name="male_radio_label">זכר</string>
+    <string name="female_radio_label">נקבה</string>
+    <string name="gender_label">מִין</string>
+    <string name="details_updated_snackbar_message">הפרטים שלך עודכנו, אנא המתן בזמן שנאמת אותם.</string>
+    <string name="error_label_text">שגיאה</string>
+    <string name="something_went_wrong">משהו השתבש</string>
+    <string name="ok_text">בסדר</string>
+    <string name="upload_failed">העלאה נכשלה</string>
+    <string name="please_fix_up_the_errors">נא לתקן את השגיאות</string>
+<!--  <string name="organisation">ארגון (אם שונה ממונית)</string>-->
+  <string name="organisation">ארגון </string>
+<!--  <string name="email_address">כתובת אימייל (אופציונלי)</string>-->
+  <string name="email_address">כתובת אימייל</string>
+  <string name="additional_phone_number">מספר טלפון נוסף (אופציונלי)</string>
+  <string name="premium_advertising_text">עותק פרימיום (אופציונלי)</string>
+  <string name="booking">הזמנות</string>
+  <string name="trips">נסיעות</string>
+  <string name="revenue">הכנסה</string>
+  <string name="yesterday">אתמול</string>
+  <string name="past_30_days">30 הימים האחרונים</string>
+  <string name="all_time">כל הזמן</string>
+
+  <string name="origin">המקור</string>
+  <string name="destination">יַעַד</string>
+  <string name="distance">מרחק</string>
+  <string name="fare">דמי נסיעה</string>
+  <string name="time">זְמַן</string>
+  <string name="upcoming_subscriptions"> מנויים קרובים</string>
+  <string name="referral_code">קוד הפניה</string>
+  <string name="referral_code_copied_to_clipboard">Referral code copied to clipboard</string>
+  <string name="continue_with"> להמשיך עם</string>
+  <string name="validating_payment"> אימות תשלום</string>
+  <string name="subscription_successful">המנוי הצליח</string>
+<string name="order_id_label">מספר הזמנה</string>
+<string name="transaction_id_label">מזהה עסקה></string>
+<string name="days_text">ימים</string>
+<string name="validity_text">תוֹקֶף</string>
+<string name="go_back">חזרה</string>
+<string name="active">פעיל</string>
+<string name="not_active">לא פעיל</string>
+<string name="you_dont_have_any_subscriptions">נא להירשם לקבלת הזמנות</string>
+<string name="per_day">/ליוֹם</string>
+<string name="pay_now">שלם עכשיו</string>
+<string name="review_order">סקור הזמנה</string>
+<string name="paypal_checkout_review_order">שלם עכשיו</string>
+<string name="default_notification_channel_name" translatable="false">Radar Taxi</string>
+    <!-- [END fcm_default_icon_string] -->
+<string name="fcm_message"> FCM הודעת</string>
+<string name="open_maps_for_direction_to_origin">פתח את מפות גוגל לקבלת הנחיות למוצא.</string>
+<string name="open_maps_for_direction_to_destination">פתח את מפות גוגל לקבלת הנחיות ליעד</string>
+<string name="version">גרסה</string>
+<string name="total_trips">סך הכל נסיעות</string>
+<string name="do_you_speak_english">Do you speak english?</string>
+<string name="yes">כן</string>
+<string name="no">לא</string>
+<string name="trip_details">פרטי הנסיעה</string>
+<string name="waze">Waze</string>
+<string name="google_maps">גוגל מפות</string>
+  <string name="auth_statment">Authorization Statement</string>
+  <string name="auth_statment_values">By using the RadarTaxi Driver app, you agree to the following:
+\nTo allow RadarTaxi to collect and use your personal information, including your name, phone number, email address, vehicle information, and location data, to provide you with the RadarTaxi Driver service.
+\nTo allow RadarTaxi to share your personal information with third-party service providers, such as payment processors and insurance companies, to provide you with the RadarTaxi Driver service.
+\nTo allow RadarTaxi to use your personal information to send you marketing and promotional materials.
+\nYou can withdraw your consent to the collection and use of your personal information at any time by deleting the RadarTaxi Driver app from your device.</string>
+
+  <string name="read_privcay_policy_before_proceed">Please read policy before submitting form Click here</string>
+</resources>

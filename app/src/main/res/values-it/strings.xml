@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<resources>
+    <!-- ITALY -->
+    <string name="app_name">Emergency.Taxi</string>
+    <string name="action_settings">Impostazioni</string>
+    <string name="first_fragment_label">Primera Parte</string>
+    <string name="second_fragment_label">Segunda Parte</string>
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+
+    <string name="hello_first_fragment">Hola primera parte</string>
+
+    <string name="hello_second_fragment">Hola segunda parte. Arg: %1$s</string>
+    <string name="hello_blank_fragment">Hola parte en blanco</string>
+    <string name="login_register">Iscriviti con il numero di telefono</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="full_name">Nome e cognome</string>
+    <string name="last_name">Cognome</string>
+    <string name="first_name">Nome</string>
+    <string name="postal_address">Indirizzo di posta</string>
+    <string name="registration_number">Targa</string>
+    <string name="personal_id">CIE</string>
+    <string name="driving_license_number">Numero di patente</string>
+    <string name="insurance_valid_until">Validità dell\'assicurazione</string>
+    <string name="registration_valid_until">Validità di immatricolazione del veicolo</string>
+    <string name="license_valid_until">Validità della patente di guida</string>
+    <string name="passenger_capacity">Capacità passeggeri</string>
+    <string name="next_button">Seguente</string>
+    <string name="change_number">Cambia numero</string>
+    <string name="profile_image">Profilo</string>
+    <string name="driving_license">Patente di guida</string>
+    <string name="vehicle_image">Veicolo</string>
+    <string name="vehicle_registration">Registrazione del veicolo</string>
+    <string name="vehicle_insurance">Assicurazione obbligatoria</string>
+    <string name="submit_details">Invia i dati</string>
+    <string name="uploading_images">Si prega di attendere il caricamento delle immagini</string>
+    <string name="edit_application_button">Modifica l\'app</string>
+    <string name="application_status">Stato dell\'applicazione</string>
+    <string name="title_activity_main">Attività principale</string>
+    <string name="navigation_drawer_open">Apri il browser</string>
+    <string name="navigation_drawer_close">Chiudi il browser</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Browser</string>
+    <string name="menu_home">Emergency.Taxi</string>
+    <string name="menu_notifications">Notifiche</string>
+    <string name="menu_statistics">Statistiche</string>
+    <string name="menu_settings">Impostazioni</string>
+    <string name="menu_subscriptions">Suscripciones</string>
+    <string name="image_name">Nome dell\'immagine</string>
+    <string name="status">Stato</string>
+    <string name="more_info">Maggiori informazioni</string>
+    <string name="street">Strada</string>
+    <string name="house_no">Numero</string>
+    <string name="neighborhood">Comune</string>
+    <string name="country">Paese</string>
+    <string name="postal_code">Codice postale(facoltativo)</string>
+    <string name="city">Città</string>
+    <string name="menu_available">Disponibile</string>
+    <string name="menu_socket_connected">Disponibile</string>
+    <string name="booking_details">Vedi sulla mappa</string>
+    <string name="profile">Profilo</string>
+    <string name="reason">Motivo:</string>
+    <string name="update_details">Actualizzare i dettagli</string>
+    <string name="updating_details_message">Aggiornamento in corso, attendere.</string>
+    <string name="edit_profile">Modifica Profilo</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annulla</string>
+    <string name="note">Nota</string>
+    <string name="after_editing_dialog_text">L\'aggiornamento è soggetto a verifica per poter ricevere i viaggi.</string>
+    <string name="continue_without_updating">Continua senza aggiornare</string>
+    <string name="label_driver_update_fragment">Aggiornare</string>
+    <string name="label_login_fragment">Emergency.Taxi</string>
+    <string name="label_driver_form_fragment">Applicazione del driver</string>
+    <string name="decline_button_text">Rifiutare</string>
+    <string name="accept_button_text">Accettare</string>
+    <string name="current_ride">Corsa attuale</string>
+    <string name="if_the_passenger_not_arrives_you_can_cancel_the_booking">Nota: se il passeggero non arriva, è possibile annullare la prenotazione.</string>
+    <string name="cancel_trip">Annullare il viaggio</string>
+    <string name="waiting_for_booking">In attesa di prenotazione</string>
+    <string name="booking_details_title">Dettagli della riserva</string>
+    <string name="allow_precise_location">Consenti una posizione precisa</string>
+    <string name="allow_precise_location_content">\"Per il corretto funzionamento dell\'app è necessaria un\'autorizzazione di localizzazione precisa."</string>
+    <string name="trip_rejected_auto_snackbar">La prenotazione è stata automaticamente rifiutata...</string>
+    <string name="start_trip_button_text">Inizio viaggio</string>
+    <string name="complete_trip_button_text">Viaggio finito</string>
+    <string name="loading_text">Caricamento in corso…</string>
+    <string name="retry_text">Ritorno</string>
+    <string name="summary_title">Sommario</string>
+    <string name="to_collect">Pagare</string>
+    <string name="refresh_button_text">Aggiornamento di stato</string>
+    <string name="you_have_not_done_any_trips_yet">Non hai ancora fatto nessun viaggio.</string>
+    <string name="you_don_t_have_any_subscriptions">Non hai un abbonamento.</string>
+    <string name="activate_button">Attivare</string>
+    <string name="view_plans_button_text">Vedi tutti i piani</string>
+    <string name="plans_fragment_label">piani</string>
+    <string name="no_plans_in_this_area">Non ci sono piani in questo settore</string>
+    <string name="select_plan_button_label">Selezionare</string>
+    <string name="days">Giorni</string>
+    <string name="price">Prezzo</string>
+    <string name="validity">Validità</string>
+    <string name="do_you_accept_credit_cards">Accettate carte di credito?</string>
+    <string name="vehicle_info">informazioni sul veicolo</string>
+    <string name="current_status">Stato attuale</string>
+    <string name="passenger_phone_number">Numero di telefono</string>
+    <string name="executive_taxi">Taxi esecutivo</string>
+    <string name="taxi">Taxi</string>
+    <string name="vehicle_type">Tipo di veicolo</string>
+    <string name="vehicle_brand">Marca</string>
+    <string name="model_year">anno di produzione</string>
+    <string name="personal_info">Informazione personale</string>
+    <string name="images_label">Immagini</string>
+    <string name="please_double_check_your_details_before_submitting_the_application_form">Si prega di ricontrollare i propri dati prima di inviare il modulo.</string>
+    <string name="logout_label">disconnettersi</string>
+    <string name="current_subscription">abbonamento in corso</string>
+    <string name="approved">PASSATO</string>
+    <string name="switch_available_label">Disponibile</string>
+    <string name="switch_not_available_label">Non disponibile</string>
+    <string-array name="vehicle_type">
+        <item>TAXI</item>
+        <item>TAXI_ESECUTIVO</item>
+    </string-array>
+    <string name="pending">IN SOSPESO</string>
+    <string name="declined">DECLINATO</string>
+    <string name="blocked">BLOCCATO</string>
+    <string name="male_radio_label">Maschio</string>
+    <string name="female_radio_label">Femmina</string>
+    <string name="gender_label">sesso</string>
+
+    <string name="details_updated_snackbar_message">I tuoi dati sono stati aggiornati, attendi che li verifichiamo.</string>
+    <string name="error_label_text">Errore</string>
+    <string name="something_went_wrong">Qualcosa è andato storto.</string>
+    <string name="ok_text">OK</string>
+    <string name="upload_failed">Caricamento fallito</string>
+    <string name="please_fix_up_the_errors">Si prega di correggere gli errori.</string>
+
+    <string name="origin">Origine</string>
+    <string name="destination">Destinazione</string>
+    <string name="distance">Distanza</string>
+    <string name="fare">Tassa</string>
+    <string name="time">Durata</string>
+    <string name="upcoming_subscriptions">prossimo abbonamento</string>
+    <string name="referral_code">Codice di riferimento</string>
+    <string name="referral_code_copied_to_clipboard">Codice di riferimento copiato negli appunti</string>
+    <string name="continue_with">Continua con</string>
+    <string name="validating_payment">Convalida del pagamento</string>
+    <string name="subscription_successful">abbonamento andato a buon fine</string>
+    <string name="order_id_label">Numero d\'ordine:</string>
+    <string name="transaction_id_label">Numero di transazione:</string>
+    <string name="validity_text">validità</string>
+    <string name="days_text">giorni</string>
+    <string name="go_back">Di ritorno</string>
+    <string name="active">Attivo</string>
+    <string name="not_active">Inattivo</string>
+    <string name="you_dont_have_any_subscriptions">Per ricevere i viaggi devi iscriverti</string>
+    <string name="per_day">/giorno</string>
+    <string name="pay_now">paga ora</string>
+    <string name="review_order">Controlla l\'ordine</string>
+    <string name="paypal_checkout_review_order">paga ora</string>
+
+    <!--    These values are for firebase messaging only-->
+    <string name="default_notification_channel_id" translatable="false">Radar Taxi Default</string>
+    <!--
+        This is the name that users will see when interacting with this channel.
+        It should describe the category of notifications that will be sent through this channel
+     -->
+    <!-- [START fcm_default_icon_string] -->
+    <string name="default_notification_channel_name" translatable="true">Radar Taxi</string>
+    <!-- [END fcm_default_icon_string] -->
+    <string name="fcm_message">Nuvola Messaggio</string>
+
+    <string name="open_maps_for_direction_to_origin">Apri google maps per le indicazioni stradali per l\'origine.</string>
+    <string name="open_maps_for_direction_to_destination">Apri google maps per le indicazioni stradali verso la destinazione.</string>
+    <string name="version">Versione</string>
+
+    <string name="total_trips">Viaggi totali</string>
+    <string name="do_you_speak_english">Parlare inglese?</string>
+    <string name="yes">sì</string>
+    <string name="no">no</string>
+    <string name="trips">Viaggi</string>
+    <string name="revenue">Reddito</string>
+    <string name="yesterday">Ieri</string>
+    <string name="past_30_days">Passati i 30 giorni</string>
+    <string name="all_time">Sempre</string>
+    <string name="trip_details">Dettagli del viaggio</string>
+    <string name="waze">Waze</string>
+    <string name="google_maps">Google Maps</string>
+<!--    <string name="organisation">Organizzazione (se diversa da Taxi)</string>-->
+    <string name="organisation">Organizzazione</string>
+<!--    <string name="email_address">Indirizzo e-mail (facoltativo)</string>-->
+    <string name="email_address">Indirizzo e-mail</string>
+    <string name="additional_phone_number">Numero di telefono aggiuntivo (facoltativo)</string>
+    <string name="premium_advertising_text">Copia premium (opzionale)</string>
+    <string name="booking">Prenotazioni</string>
+    <string name="auth_statment">Authorization Statement</string>
+    <string name="auth_statment_values">By using the RadarTaxi Driver app, you agree to the following:
+\nTo allow RadarTaxi to collect and use your personal information, including your name, phone number, email address, vehicle information, and location data, to provide you with the RadarTaxi Driver service.
+\nTo allow RadarTaxi to share your personal information with third-party service providers, such as payment processors and insurance companies, to provide you with the RadarTaxi Driver service.
+\nTo allow RadarTaxi to use your personal information to send you marketing and promotional materials.
+\nYou can withdraw your consent to the collection and use of your personal information at any time by deleting the RadarTaxi Driver app from your device.</string>
+
+    <string name="read_privcay_policy_before_proceed">Please read policy before submitting form Click here</string>
+</resources>

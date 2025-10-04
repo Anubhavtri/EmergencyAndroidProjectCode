@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottom_sheet_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/booking_sheet_background"
+        android:paddingLeft="16dp"
+        android:paddingTop="8dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="8dp"
+        >
+
+        <View
+            android:id="@+id/handle"
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:background="@drawable/bottom_sheet_handle"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/titleTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/waiting_for_booking"
+            android:textStyle="bold"
+            android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
+            app:layout_constraintEnd_toStartOf="@+id/progressIndicator"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/handle"
+
+            app:layout_constraintCircleRadius="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+           />
+
+<!--        <TextView-->
+<!--            android:id="@+id/titleTextView"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="8dp"-->
+<!--            android:text="@string/waiting_for_booking"-->
+<!--            android:textStyle="bold"-->
+<!--            android:gravity="center"-->
+<!--            app:layout_constraintCircleRadius="0dp"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintHorizontal_bias="0.5"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:guidelineUseRtl="false"-->
+<!--            android:textAppearance="@style/TextAppearance.Material3.TitleLarge"-->
+<!--            app:layout_constraintTop_toBottomOf="@id/handle" />-->
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progressIndicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            style="@style/Widget.Material3.CircularProgressIndicator.Small"
+            app:layout_constraintBottom_toBottomOf="@+id/titleTextView"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/titleTextView"
+            app:trackCornerRadius="99dp"
+            app:trackThickness="4dp" />
+
+<!--        <com.google.android.material.progressindicator.CircularProgressIndicator-->
+<!--            android:id="@+id/progressIndicator"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:indeterminate="true"-->
+<!--            style="@style/Widget.Material3.CircularProgressIndicator.Small"-->
+<!--            app:layout_constraintBottom_toBottomOf="@+id/titleTextView"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toTopOf="@+id/titleTextView"-->
+<!--            app:trackCornerRadius="99dp"-->
+<!--            app:trackThickness="4dp" />-->
+
+        <include
+            layout="@layout/booking_details_layout"
+            android:id="@+id/bookingDetailsView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/titleTextView"
+            android:visibility="gone"
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>
+
+
+    <!--<cn.iwgang.countdownview.CountdownView-->
+    <!--android:id="@+id/countDown"-->
+    <!--android:layout_width="wrap_content"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:textAppearance="@style/TextAppearance.AppCompat.Display1"-->
+    <!--app:isHideTimeBackground="false"-->
+    <!--app:isShowDay="false"-->
+    <!--app:isShowHour="false"-->
+    <!--app:isShowMinute="false"-->
+    <!--app:isTimeTextBold="true"-->
+    <!--app:layout_constraintBottom_toTopOf="@+id/bottomDivider"-->
+    <!--app:layout_constraintEnd_toEndOf="parent"-->
+    <!--app:layout_constraintTop_toBottomOf="@+id/topDivider"-->
+    <!--app:suffixSecond="s"-->
+    <!--app:timeBgColor="@color/colorPrimary"-->
+    <!--app:timeBgRadius="100dp"-->
+    <!--app:timeBgSize="48dp"-->
+    <!--app:timeTextColor="@color/colorAccent"-->
+    <!--app:timeTextSize="26sp" />-->

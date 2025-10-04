@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialogTextView"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/pay_now"
+    android:textAppearance="@style/TextAppearance.Material3.HeadlineMedium"
+    android:textStyle="bold"
+    android:padding="32dp">
+
+</TextView>

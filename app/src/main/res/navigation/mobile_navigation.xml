@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.pickurpage.emergencydriver.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+
+    <fragment
+        android:id="@+id/tripsFragment"
+        android:name="com.pickurpage.emergencydriver.ui.trips.TripsFragment"
+        android:label="@string/trips"
+        tools:layout="@layout/fragment_trips" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.pickurpage.emergencydriver.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_nav_settings_to_to_login_activity"
+            app:destination="@id/to_login_activity" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_subscriptions"
+        android:name="com.pickurpage.emergencydriver.ui.subscriptions.SubscriptionsFragment"
+        android:label="@string/menu_subscriptions"
+        tools:layout="@layout/fragment_subscriptions">
+        <action
+            android:id="@+id/action_nav_subscriptions_to_plansFragment"
+            app:destination="@id/plansFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/plansFragment"
+        android:name="com.pickurpage.emergencydriver.ui.plans.PlansFragment"
+        android:label="@string/plans_fragment_label"
+        tools:layout="@layout/fragment_plans">
+        <action
+            android:id="@+id/action_plansFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <action
+            android:id="@+id/action_plansFragment_to_nav_subscriptions"
+            app:destination="@id/nav_subscriptions"
+            app:popUpTo="@id/nav_subscriptions"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <activity
+        android:id="@+id/to_login_activity"
+        android:name="com.pickurpage.emergencydriver.LoginActivity"
+        android:label="activity_login"
+        tools:layout="@layout/activity_login" />
+    <fragment
+        android:id="@+id/webViewFragment"
+        android:name="com.pickurpage.emergencydriver.ui.web.WebViewFragment"
+        android:label="fragment_web_view"
+        tools:layout="@layout/fragment_web_view">
+        <argument
+            android:name="url"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_statistics"
+        android:name="com.pickurpage.emergencydriver.ui.statistics.StatisticsFragment"
+        android:label="@string/menu_statistics"
+        tools:layout="@layout/fragment_statistics" >
+        <action
+            android:id="@+id/action_nav_statistics_to_tripsFragment"
+            app:destination="@id/tripsFragment" />
+    </fragment>
+<!--    <activity-->
+<!--        android:id="@+id/to_nav_auth"-->
+<!--        android:name="com.pickurpage.emergencydriver."-->
+<!--        android:label="@string/auth_statment"-->
+<!--        tools:layout="@layout/activity_auth_statement" />-->
+    <fragment
+        android:id="@+id/to_nav_auth_fra"
+        android:name="com.pickurpage.emergencydriver.AuthStatementFragment"
+        android:label="@string/auth_statment"
+        tools:layout="@layout/fragment_auth_statement" />
+    <fragment
+        android:id="@+id/nav_auth"
+        android:name="com.pickurpage.emergencydriver.AuthStatementFragment"
+        android:label="@string/auth_statment"
+        tools:layout="@layout/fragment_auth_statement">
+        <action
+            android:id="@+id/action_nav_auth_to_to_auth_fragment"
+            app:destination="@id/to_nav_auth_fra" />
+    </fragment>
+</navigation>

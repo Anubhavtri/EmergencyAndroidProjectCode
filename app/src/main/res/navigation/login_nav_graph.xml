@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/login_nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.pickurpage.emergencydriver.LoginFragment"
+        android:label="@string/label_login_fragment"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_verifyingStatusFragment"
+            app:destination="@id/verifyingStatusFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_driverEditFormFragment"
+            app:destination="@id/driverEditFormFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/driverFormFragment"
+        android:name="com.pickurpage.emergencydriver.ui.driverForm.DriverFormFragment"
+        android:label="@string/label_driver_form_fragment"
+        tools:layout="@layout/fragment_driver_form">
+        <action
+            android:id="@+id/action_driverFormFragment_to_driverFormSubmitStatus2"
+            app:destination="@id/verifyingStatusFragment" />
+        <action
+            android:id="@+id/action_driverFormFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/verifyingStatusFragment"
+        android:name="com.pickurpage.emergencydriver.ui.verifingStatus.VerifyingStatusFragment"
+        android:label=""
+        tools:layout="@layout/fragment_verifying_status">
+        <action
+            android:id="@+id/action_verifyingStatusFragment_to_driverEditFormFragment"
+            app:destination="@id/driverEditFormFragment" />
+        <action
+            android:id="@+id/action_verifyingStatusFragment_to_driverFormFragment"
+            app:destination="@id/driverFormFragment" />
+        <action
+            android:id="@+id/action_verifyingStatusFragment_to_playground"
+            app:destination="@id/playground" />
+    </fragment>
+    <fragment
+        android:id="@+id/driverEditFormFragment"
+        android:name="com.pickurpage.emergencydriver.ui.driverEditForm.DriverEditFormFragment"
+        android:label="@string/label_driver_update_fragment"
+        tools:layout="@layout/fragment_driver_edit_form" >
+        <action
+            android:id="@+id/action_driverEditFormFragment_to_verifyingStatusFragment"
+            app:destination="@id/verifyingStatusFragment" />
+        <action
+            android:id="@+id/action_nav_auth_to_to_auth_fragmentt"
+            app:destination="@id/nav_authh" />
+    </fragment>
+    <fragment
+        android:id="@+id/playground"
+        android:name="com.pickurpage.emergencydriver.Playground"
+        android:label="fragment_playground"
+        tools:layout="@layout/fragment_playground" />
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="com.pickurpage.emergencydriver.MainActivity"
+        android:label="app_bar_main"
+        tools:layout="@layout/app_bar_main" />
+    <fragment
+        android:id="@+id/nav_authh"
+        android:name="com.pickurpage.emergencydriver.AuthStatementFragment"
+        android:label="@string/auth_statment"
+        tools:layout="@layout/fragment_auth_statement">
+        <action
+            android:id="@+id/action_nav_auth_to_to_auth_fragmentt"
+            app:destination="@id/to_nav_auth_frag" />
+    </fragment>
+    <fragment
+        android:id="@+id/to_nav_auth_frag"
+        android:name="com.pickurpage.emergencydriver.AuthStatementFragment"
+        android:label="@string/auth_statment"
+        tools:layout="@layout/fragment_auth_statement" />
+</navigation>

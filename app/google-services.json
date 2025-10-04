@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "586022806802",
+    "project_id": "emergencydriver-e3558",
+    "storage_bucket": "emergencydriver-e3558.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586022806802:android:714602c53189e57ceebfcb",
+        "android_client_info": {
+          "package_name": "com.pickurpage.emergencydriver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "586022806802-ipa7rlud3n0k1mngsgnnqqqrhihllmdb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pickurpage.emergencydriver",
+            "certificate_hash": "b18cd1982cf4e1dfb38b05447240cfcad11729cc"
+          }
+        },
+        {
+          "client_id": "586022806802-vbe5f7vons7guhu6uk5ar30c93q4h03v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy9ogS18NuwKaZvrrZHSAzN6kFO9seVBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "586022806802-o37erf673rud3aks4jf437kjkvrtovau.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

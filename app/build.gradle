@@ -1,0 +1,137 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin'
+    // For Safe Args
+    id 'androidx.navigation.safeargs.kotlin'
+}
+apply plugin: 'com.google.gms.google-services'  // Google Services plugin
+apply plugin: 'kotlin-kapt'
+
+android {
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.pickurpage.emergencydriver"
+//        Increased minSdk to 23 because of paypal, before paypal it was 21
+        minSdk 23
+        targetSdk 34
+        versionCode 5
+        versionName "1.0.5"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.core:core-ktx:1.7.0'
+    implementation 'androidx.appcompat:appcompat:1.4.1'
+    implementation 'com.google.android.material:material:1.5.0'
+
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.3'
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.4.0'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.4.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.3.1'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.3.1'
+    implementation 'com.google.android.gms:play-services-location:19.0.1'
+    implementation 'androidx.work:work-runtime-ktx:2.7.1'
+    implementation 'com.google.firebase:firebase-messaging-ktx:23.0.3'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+    // Import the BoM for the Firebase platform
+    implementation platform('com.google.firebase:firebase-bom:29.0.4')
+    // Declare the dependency for the Firebase Authentication library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    implementation 'com.google.firebase:firebase-auth-ktx'
+    implementation 'com.firebaseui:firebase-ui-auth:7.2.0'
+    //The below dependency is added because of the following error
+    implementation 'com.google.android.gms:play-services-auth:20.1.0'
+    //java.lang.IllegalArgumentException: com.pickurpage.emergencydriver: Targeting S+ (version 31 and above) requires that one of FLAG_IMMUTABLE or FLAG_MUTABLE be specified when creating a PendingIntent.
+    //Strongly consider using FLAG_IMMUTABLE, only use FLAG_MUTABLE if some functionality depends on the PendingIntent being mutable, e.g. if it needs to be used with inline replies or bubbles.
+    //Validation Library, good to use
+    implementation 'io.github.wellingtoncosta:convalida-ktx:3.2.0'
+    // https://github.com/VMadalin/easypermissions-ktx
+    implementation 'com.vmadalin:easypermissions-ktx:1.0.0'
+    // For require activity and all that stuff, used to handle camera using new API
+    //https://developer.android.com/jetpack/androidx/releases/fragment#kts
+    implementation "androidx.fragment:fragment-ktx:1.4.1"
+    implementation "androidx.activity:activity-ktx:1.4.0"
+    //Retrofit
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.google.code.gson:gson:2.9.0'
+    // For interceptor
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.5.0'
+    //Image loading library
+    implementation("io.coil-kt:coil:1.4.0")
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+    //PhotoView for zoom effect
+    implementation 'com.github.chrisbanes:PhotoView:2.1.4'
+    //Image cropper
+    implementation 'com.github.CanHub:Android-Image-Cropper:4.1.0'
+    // Declare the dependency for the Cloud Storage library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    implementation 'com.google.firebase:firebase-storage-ktx'
+    // Google Maps
+    implementation 'com.google.android.gms:play-services-maps:18.0.2'
+    // Bottom Sheets
+    def maxkeppeler = '2.2.7'
+    implementation "com.maxkeppeler.sheets:core:$maxkeppeler"
+    implementation "com.maxkeppeler.sheets:info:$maxkeppeler"
+    implementation "com.maxkeppeler.sheets:info:$maxkeppeler"
+    implementation "com.maxkeppeler.sheets:options:$maxkeppeler"
+    implementation "com.maxkeppeler.sheets:calendar:$maxkeppeler"
+
+
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+    implementation 'com.github.iwgang:countdownview:2.1.6'
+    implementation 'com.daimajia.androidanimations:library:2.4@aar'
+
+    implementation('io.socket:socket.io-client:2.0.0') {
+        exclude group: 'org.json', module: 'json'
+    }
+
+    implementation 'com.beust:klaxon:5.5'
+
+    implementation 'com.lionscribe.open.libphonenumber:geocoder:8.12.18.1'
+
+    implementation 'com.github.angads25:toggle:1.1.0'
+
+    // PayPal Checkout SDK Libraries
+//    implementation 'com.paypal.checkout:android-sdk:0.6.1'
+//    implementation 'com.paypal.checkout:android-sdk:1.1.0'
+
+//    implementation 'com.paypal.android:paypal-web-payments:1.4.0'
+//    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.0"))
+
+
+    //Datetime libary
+    implementation 'com.github.cesarferreira:tempo:0.7.0'
+
+    // Safety net
+    implementation 'com.google.firebase:firebase-appcheck-debug:16.0.0-beta06'
+}

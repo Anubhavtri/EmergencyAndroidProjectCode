@@ -1,0 +1,74 @@
+package com.pickurpage.emergencydriver.utils;
+
+import android.app.Activity;
+import android.app.Dialog;
+import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.graphics.drawable.ColorDrawable;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.Window;
+import android.widget.Toast;
+
+import com.pickurpage.emergencydriver.R;
+
+public class ErrorMessage {
+
+    public static void I(Context cx, Class<?> startActivity, Bundle data) {
+        Intent i = new Intent(cx, startActivity);
+        if (data != null)
+            i.putExtras(data);
+        cx.startActivity(i);
+        onAnim((Activity) cx);
+    }
+
+    public static void I_clear(Context cx, Class<?> startActivity, Bundle data) {
+        Intent i = new Intent(cx, startActivity);
+        i.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        if (data != null)
+            i.putExtras(data);
+        cx.startActivity(i);
+        onAnim((Activity) cx);
+    }
+
+    public static void E(String msg) {
+       if (true)
+            Log.e("Log.E By Burhan", msg);
+    }
+
+
+
+
+
+    public static void T(Context c, String msg) {
+        Toast.makeText(c, msg, Toast.LENGTH_SHORT).show();
+    }
+    public static void onAnim(Activity activity) {
+        try{
+        activity.overridePendingTransition(android.R.anim.fade_in,android.R.anim.fade_out);}
+        catch (Exception e){}
+    }
+
+    public static void I_ActivityForResult(Activity cx, Class<?> startActivity, Bundle data,int requestCode) {
+        Intent intent = new Intent(cx, startActivity);
+        if (data != null)
+            intent.putExtras(data);
+        cx.startActivityForResult(intent, requestCode);
+        onAnim(cx);
+    }
+//    public static Dialog initProgressDialog(Context c) {
+//        Dialog dialog = new Dialog(c);
+//        dialog.setCanceledOnTouchOutside(false);
+//        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+//        dialog.setContentView(R.layout.dialog_loader);
+//        dialog.getWindow().setBackgroundDrawable(new ColorDrawable(android.graphics.Color.TRANSPARENT));
+//        dialog.show();
+//        return dialog;
+//    }
+   public static void sharedPre(Context cx, Class<?> startActivity, Bundle data) {
+
+
+   }
+
+}

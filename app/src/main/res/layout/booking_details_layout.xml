@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="16dp"
+    android:paddingBottom="16dp">
+
+
+    <com.google.android.material.divider.MaterialDivider
+        android:id="@+id/topDivider"
+        style="@style/Widget.Material3.MaterialDivider"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <include
+        android:id="@+id/countDownView"
+        layout="@layout/countdown_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topDivider" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/directionsToDestinationButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/ic_round_directions_24"
+        app:fabSize="mini"
+        app:tint="@color/colorAccent"
+        app:backgroundTint="@color/colorPrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/countDownView" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/passengerPhoneButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/ic_round_phone_24"
+        app:fabSize="mini"
+        app:tint="@color/colorAccent"
+        app:backgroundTint="@color/colorPrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/directionsToDestinationButton" />
+
+<!--    <com.google.android.material.floatingactionbutton.FloatingActionButton-->
+<!--        android:id="@+id/directionsToOriginButton"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:clickable="true"-->
+<!--        app:fabSize="mini"-->
+<!--        app:tint="@color/colorAccent"-->
+<!--        app:backgroundTint="@color/colorPrimary"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/directionsToDestinationButton"-->
+<!--        app:layout_constraintStart_toStartOf="@+id/directionsToDestinationButton"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/directionsToDestinationButton"-->
+<!--        app:srcCompat="@drawable/ic_round_directions_24" />-->
+
+    <TextView
+        android:id="@+id/driverNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/topDivider" />
+
+    <TextView
+        android:id="@+id/nameValueTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="Anubhav"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/driverNameTextView"
+        app:layout_constraintTop_toTopOf="@+id/driverNameTextView" />
+
+
+    <TextView
+        android:id="@+id/passengerPhoneTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/fone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/driverNameTextView" />
+
+    <TextView
+        android:id="@+id/passengerPhoneValueTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/passengerPhoneTextView"
+        app:layout_constraintTop_toTopOf="@+id/passengerPhoneTextView" />
+
+    <TextView
+        android:id="@+id/whenTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/when"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/passengerPhoneValueTextView" />
+
+    <TextView
+        android:id="@+id/whenValueTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/whenTextView"
+        app:layout_constraintTop_toTopOf="@+id/whenTextView" />
+
+    <TextView
+        android:id="@+id/whereTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/where"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/whenTextView" />
+
+    <TextView
+        android:id="@+id/whereValueTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/whereTextView"
+        app:layout_constraintTop_toTopOf="@+id/whereTextView" />
+
+    <TextView
+        android:id="@+id/theProblemTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/the_problem"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/whereTextView" />
+
+    <TextView
+        android:id="@+id/theProblemTextViewValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/theProblemTextView"
+        app:layout_constraintTop_toTopOf="@+id/theProblemTextView" />
+
+    <TextView
+        android:id="@+id/supervisedTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/supervised_by"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/theProblemTextView" />
+
+    <TextView
+        android:id="@+id/supervisedTextViewValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/supervisedTextView"
+        app:layout_constraintTop_toTopOf="@+id/supervisedTextView" />
+
+
+<!--    <TextView-->
+<!--        android:id="@+id/PreparedByNameTextView"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:text="supervised by "-->
+<!--        style="@style/textBold"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/passengerPhoneValueTextView" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/StoryOfEmeregncyNameTextView"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:text="Anubhav called at 6:01 from 9910426838 from car "-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/PreparedByNameTextView" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/ProblemNameTextView"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:text="Problem of user filled in form "-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/StoryOfEmeregncyNameTextView" />-->
+
+    <ImageView
+        android:id="@+id/destinationIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:visibility="invisible"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/supervisedTextView"
+        app:srcCompat="@drawable/ic_round_location_on_24"
+        app:tint="@color/red" />
+    <TextView
+        android:id="@+id/destinationTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="+948446586315"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toStartOf="@+id/directionsToDestinationButton"
+        app:layout_constraintStart_toEndOf="@+id/destinationIcon"
+        app:layout_constraintTop_toTopOf="@+id/destinationIcon" />
+<!--    <TextView-->
+<!--        android:id="@+id/ObservationNameTextView"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:text="Observation of user filled in form "-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/supervisedTextView" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/originTextView"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="16dp"-->
+<!--        android:text="origin address here"-->
+<!--        android:visibility="gone"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/ObservationNameTextView"-->
+<!--        app:layout_constraintStart_toEndOf="@+id/origImageView"-->
+<!--        app:layout_constraintTop_toTopOf="@+id/origImageView" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/destinationTextView"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="16dp"-->
+<!--        android:text="destination address here"-->
+<!--        app:layout_constraintStart_toStartOf="@+id/destImageView"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/originTextView"-->
+<!--        app:layout_constraintStart_toEndOf="@+id/destImageView"-->
+<!--        app:layout_constraintTop_toTopOf="@+id/destImageView" />-->
+
+    <TextView
+        android:id="@+id/distanceTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="26 km"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView4"
+        app:layout_constraintTop_toTopOf="@+id/imageView4" />
+
+    <TextView
+        android:id="@+id/fareTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="1000 Pesos"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView3"
+        app:layout_constraintEnd_toStartOf="@+id/imageView4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView3"
+        app:layout_constraintTop_toTopOf="@+id/imageView3" />
+
+
+    <TextView
+        android:id="@+id/durationTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="19 minutes"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView5"
+        app:layout_constraintEnd_toStartOf="@+id/imageView3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView5"
+        app:layout_constraintTop_toTopOf="@+id/imageView5" />
+
+    <Button
+        android:id="@+id/declineButton"
+        style="@style/filledButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/red"
+        android:text="@string/decline_button_text"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@+id/acceptBooking"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5" />
+
+    <Button
+        android:id="@+id/acceptBooking"
+        style="@style/filledButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/accept_button_text"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/startTripButton"
+        style="@style/filledButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/i_start_button_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5" />
+
+    <Button
+        android:id="@+id/completeTripButton"
+        style="@style/filledButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/complete_trip_button_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5" />
+
+    <TextView
+        android:id="@+id/noteCancelBookingTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="4dp"
+        android:visibility="gone"
+        android:text="@string/if_the_passenger_not_arrives_you_can_cancel_the_booking"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toStartOf="@+id/canceltrip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/startTripButton" />
+
+    <Button
+        android:id="@+id/canceltrip"
+        style="@style/textButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cancel_trip"
+        android:textSize="14sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/noteCancelBookingTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/noteCancelBookingTextView"
+
+        />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/durationTextView"
+        app:layout_constraintEnd_toStartOf="@+id/fareTextView"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:visibility="gone"
+        app:layout_constraintStart_toEndOf="@+id/durationTextView"
+        app:layout_constraintTop_toTopOf="@+id/durationTextView"
+        app:srcCompat="@drawable/ic_round_credit_card_24" />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/origImageView"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="16dp"-->
+<!--        android:visibility="gone"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/ObservationNameTextView"-->
+<!--        app:srcCompat="@drawable/ic_baseline_trip_origin_24"-->
+<!--        app:tint="@color/green" />-->
+
+<!--    <ImageView-->
+<!--        android:id="@+id/destImageView"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="16dp"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/originTextView"-->
+<!--        app:srcCompat="@drawable/ic_round_location_on_24"-->
+<!--        app:tint="@color/red" />-->
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/fareTextView"
+        app:layout_constraintEnd_toStartOf="@+id/distanceTextView"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/fareTextView"
+        app:layout_constraintTop_toTopOf="@+id/fareTextView"
+        app:srcCompat="@drawable/ic_round_directions_24" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toStartOf="@+id/durationTextView"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/destinationTextView"
+        app:srcCompat="@drawable/ic_round_access_alarms_24" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

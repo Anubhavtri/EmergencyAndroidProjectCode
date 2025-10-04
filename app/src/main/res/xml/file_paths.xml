@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022.
+  ~ Truly Mittal
+  ~ PICKURPAGE LLP
+  -->
+
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path
+        name="images"
+        path="Android/data/com.pickurpage.emergencydriver/files/Pictures" />
+</paths>
